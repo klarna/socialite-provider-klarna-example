@@ -15,7 +15,7 @@ KLARNA_CLIENT_SECRET=""
 KLARNA_REDIRECT_URI=""
 ```
 
-You can get the client ID and client secret from merchant portal (generate a new API key and use it as a secret).
+You can get the client ID and client secret from the merchant portal (generate a new API key and use it as a secret).
 
 The redirect URI should be the URL of the application where the user will be redirected after the authentication. It should be a backend route that will handle the authentication response. The response from Klarna will contain the user details and the refresh token using which you can create a user account in your database.
 
@@ -92,7 +92,7 @@ Fetch user details received from Klarna and create a user account in your databa
 $user = Socialite::driver('klarna')->user();
 ```
 
-The fields on the user objects are as documented in [Socialiate Klarna Provider documentation](https://socialiteproviders.com/klarna/#usage).
+The fields on the user objects are as documented in [Socialite Klarna Provider documentation](https://socialiteproviders.com/klarna/#usage).
 
 Get the refresh token from the user object.
 
